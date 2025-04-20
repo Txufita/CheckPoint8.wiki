@@ -265,33 +265,7 @@ Los bucles son un tipo de herramienta que nos permiten automatizar tareas que se
 >     `7`
 >     `8`
 >     `9`
-
-> ## Como iterar usando bucles en JavaScript
-
-> Los bucles **while** se ejecutan mientras que la condición dentro de los ( ) devuelve verdadero ( true ). Ejemplo:
-
-> `while(condicion){`
-> `codigo...`
-> `}`
-
-> **Pista 1:**
-
-> Usa una variable de iteración como la variable i en la condición de tu bucle.
-
-> `var i = 0;`
-> `while(i <= 4){`
-> `}`
-
-> **Solución:**
-
-
-> `var miArray = [];`
-
-> `var i = 0;`
-> `while (i <= 4){`
->     `miArray.push(i);`
->     `i++;`
-> `}`
+`
 
 > ### 5. Do...while loop
 
