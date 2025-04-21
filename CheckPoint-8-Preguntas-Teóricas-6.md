@@ -1,3 +1,4 @@
+
 # ¿Qué es la programación orientada a objetos?
 
 La programación Orientada a objetos se define como un paradigma de la programación, una manera de programar específica, donde se organiza el código en unidades denominadas clases, de las cuales se crean objetos que se relacionan entre sí para conseguir los objetivos de las aplicaciones.
@@ -85,6 +86,7 @@ En este caso "Coche" sería el nombre de la clase. Con la palabra "new" se crea 
 Dentro de los paréntesis podríamos colocar parámetros con los que inicializar el objeto de la clase coche, como podría ser su color, o su marca.
 
 **Estados en objetos**
+
 Cuando tenemos un objeto sus propiedades toman valores. Por ejemplo, cuando tenemos un coche la propiedad color tomará un valor en concreto, como por ejemplo rojo o gris metalizado. El valor concreto de una propiedad de un objeto se llama estado.
 
 Para acceder a un estado de un objeto para ver su valor o cambiarlo se utiliza el operador punto.
@@ -93,6 +95,7 @@ miCoche.color = "rojo"
 El objeto es miCoche, luego colocamos el operador punto y por último el nombre de la propiedad a la que deseamos acceder. En este ejemplo estamos cambiando el estado de la propiedad "color" del objeto al valor "rojo". Esto lo hacemos con una simple asignación.
 
 **Mensajes en objetos**
+
 Un mensaje en un objeto es la acción de efectuar una llamada a un método. Por ejemplo, cuando le decimos a un objeto coche que se ponga en marcha estamos pasándole el mensaje "ponte en marcha".
 Para mandar mensajes a los objetos utilizamos el operador punto, seguido del método que deseamos invocar y los paréntesis, como en las llamadas a las funciones.
 
@@ -101,6 +104,7 @@ En este ejemplo pasamos el mensaje "ponteEnMarcha" al objeto "miCoche".
 
 Después del nombre del método que queremos invocar hay que colocar paréntesis, igual que cuando invocamos una función. Dentro de los paréntesis irían los parámetros, si es que el método los requiere.
 
+![](https://ci3.googleusercontent.com/meips/ADKq_NYTh-Z75i1RyRHLKZMbW9jZKud3fVjZDM-WTScUtDj8iiIG15WvoFI-8QpRKKUw3ebCwjKQ8xMccfx7y9J_XmXhE1ApYf5t_xoTZ1gFTXVZrTbKXJFWNODrYtcI6h5SSz3ueoyOcP5q8ZDKCptaU1Clolqe1tVA=s0-d-e1-ft#https://www.pontia.tech/wp-content/uploads/2025/01/que-es-la-programacion-orientada-a-objetos.png)
 
 La herencia sirve para crear objetos que incorporen propiedades y métodos de otros objetos. Así podremos construir unos objetos a partir de otros sin tener que reescribirlo todo. 
 
