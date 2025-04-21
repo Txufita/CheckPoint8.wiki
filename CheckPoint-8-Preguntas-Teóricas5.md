@@ -6,7 +6,7 @@ Se denota con tres puntos «...» seguidos de una expresión o un iterable. El o
 
 Puede utilizarse para concatenar arrays, crear copias superficiales de arrays, convertir cadenas en arrays de caracteres, fusionar o clonar objetos y pasar dinámicamente valores a funciones o constructores, entre otros casos de uso.
 
-El operador spread simplifica las operaciones complejas y permite un código más expresivo y eficiente. Esto lo convierte en una función muy popular entre los [desarrolladores de JavaScript](https://kinsta.com/es/blog/salario-desarrollador-java/).
+El operador spread simplifica las operaciones complejas y permite un código más expresivo y eficiente. 
 
 Sintaxis y Uso del Operador Spread de JavaScript
 Veamos algunos ejemplos de uso del operador spread con arrays, cadenas y objetos para ilustrar su sintaxis y uso.
